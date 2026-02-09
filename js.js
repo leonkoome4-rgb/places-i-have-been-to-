@@ -76,7 +76,7 @@ function escapeHtml(s) {
     .replace(/'/g, '&#39;');
 }
 
-// initial render
+
 renderPlaces();
 updateCount();
 
