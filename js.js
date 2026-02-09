@@ -40,7 +40,9 @@ addForm.addEventListener('submit', (e) => {
   places.push(p);
   renderPlaces();
   form.reset();
-  addSection.style.display = 'none';
+  // Keep the form open so the user can add multiple places quickly
+  form.location.focus();
+  updateCount();
 });
 
 function renderPlaces() {
@@ -76,3 +78,10 @@ function escapeHtml(s) {
 
 // initial render
 renderPlaces();
+updateCount();
+
+function updateCount() {
+  const count = places.length;
+  const el = document.getElementById('places-count');
+  if (el) el.textContent = `${count} place${count === 1 ? '' : 's'}`;
+}
