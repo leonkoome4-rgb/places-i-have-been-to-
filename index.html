@@ -1,24 +1,45 @@
+<!doctype html>
 <html>
-<body>
-<h1>My Places You've Been</h1>
+    <head>
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width,initial-scale=1" />
+        <title>Places You've Been</title>
+        <link rel="stylesheet" href="style.css" />
+    </head>
+    <body>
+        <h1>My Places You've Been</h1>
 
+        <section id="controls">
+            <button id="toggle-add">Add a place</button>
+        </section>
 
+        <section id="add-section" style="display:none; margin-top:12px;">
+            <form id="add-form">
+                <label>
+                    Location: <input name="location" required />
+                </label>
+                <label>
+                    Landmarks (comma separated): <input name="landmarks" />
+                </label>
+                <label>
+                    Time of year: <input name="timeOfYear" />
+                </label>
+                <label>
+                    Notes: <input name="notes" />
+                </label>
+                <button type="submit">Add place</button>
+            </form>
+        </section>
 
+        <section id="places-section" style="margin-top:18px;">
+            <h2>Places</h2>
+            <ul id="places-list"></ul>
+            <div id="place-details" style="margin-top:12px;"></div>
+        </section>
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+        <script src="js.js"></script>
+    </body>
+</html>
 
 
 
